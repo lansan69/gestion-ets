@@ -1,0 +1,94 @@
+# ============================================================
+# .gitignore — gestion_ets_escom (Flutter multi-plataforma)
+# ============================================================
+
+# ----- Archivos misceláneos del sistema operativo -----
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# ----- Variables de entorno (credenciales de Supabase y configuración sensible) -----
+# El archivo .env es cargado por flutter_dotenv y NO debe subirse al repositorio.
+# Cada desarrollador debe crear su propio .env local a partir de .env.example
+.env
+.env.*
+!.env.example
+
+# ----- IntelliJ IDEA / Android Studio -----
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# ----- VS Code -----
+# Descomenta la siguiente línea si no deseas versionar la configuración de VS Code
+# .vscode/
+
+# ----- Flutter / Dart / Pub -----
+# Directorio de herramientas generadas por el SDK de Dart
+.dart_tool/
+
+# Archivos de plugins generados automáticamente por Flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Caché local de paquetes de Pub
+.pub-cache/
+.pub/
+
+# Directorio de compilación (artefactos generados)
+/build/
+
+# Documentación generada por dart doc
+**/doc/api/
+
+# Identificador interno del último build de iOS
+**/ios/Flutter/.last_build_id
+
+# ----- Cobertura de pruebas -----
+/coverage/
+lcov.info
+/test-results/
+
+# ----- Android -----
+# Archivo con la configuración de firma de la aplicación (contiene rutas y contraseñas)
+**/android/key.properties
+
+# Archivos de almacén de claves de firma
+*.jks
+*.keystore
+
+# Artefactos de build de Android Studio
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# ----- iOS -----
+# Dependencias de CocoaPods (se reinstalan con `pod install`)
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+
+# ----- macOS -----
+# Dependencias de CocoaPods para macOS
+**/macos/Pods/
+**/macos/.symlinks/
+
+# ----- Supabase (configuración local generada) -----
+.supabase/
+
+# ----- Simbolización (generado al compilar con ofuscación) -----
+app.*.symbols
+
+# ----- Mapas de ofuscación -----
+app.*.map.json
